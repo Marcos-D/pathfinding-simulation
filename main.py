@@ -152,6 +152,6 @@ if __name__ == '__main__':
             lines = file.readlines()
             if args.load_num in range(len(lines)):
                 print("loading test case {}...".format(args.load_num))
-                game.grid.load(" ".join(lines[args.load_num].split()[4:]))
+                game.grid.load(" ".join(lines[args.load_num].split()[3:]))
 
         game.loop()
